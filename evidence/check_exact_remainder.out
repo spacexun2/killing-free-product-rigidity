@@ -1,0 +1,6 @@
+dims (2,2) seed 1: R_g(x,y,y,x) = +3.630881e-01 ; F_a r = +2.086061e-01 ; quadratic part = +1.544821e-01 ; identity exact: True
+dims (2,2) seed 2: R_g(x,y,y,x) = -1.102319e+00 ; F_a r = -1.151526e+00 ; quadratic part = +4.920778e-02 ; identity exact: True
+dims (2,3) seed 3: R_g(x,y,y,x) = +1.724124e+01 ; F_a r = +7.695696e+00 ; quadratic part = +9.545547e+00 ; identity exact: True
+dims (3,2) seed 4: R_g(x,y,y,x) = +2.913495e+01 ; F_a r = +2.906597e+01 ; quadratic part = +6.898280e-02 ; identity exact: True
+dims (3,3) seed 5: R_g(x,y,y,x) = -3.445925e+00 ; F_a r = -1.946473e+01 ; quadratic part = +1.601880e+01 ; identity exact: True
+exact identity (I) confirmed in factor dimensions (2,2), (2,3), (3,2), (3,3)

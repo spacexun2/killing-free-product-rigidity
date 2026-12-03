@@ -1,0 +1,67 @@
+{
+  "status": "EXACT_ARITHMETIC_CHECKS_PASSED",
+  "analytic_proof_machine_verified": false,
+  "arbitrary_dimension": {
+    "lambda": "(-n/2 + n/p + 1)/(m + n/p)",
+    "theta": "(2*m + n - 2)/(m*p + n)",
+    "theta_minus_one": "(m*(2-p)-2)/(mp+n)",
+    "strict_absorption_condition": "m*(2-p) > 2",
+    "defect_absorption_power_of_y": 1,
+    "uniform_norm_defect_power": "m/(m*q + n)",
+    "uniform_norm_input_power": "-m/(m*q + n) + 1"
+  },
+  "main_parameters": {
+    "n": 4,
+    "m": "5/2",
+    "p": "8/7",
+    "lambda": "5/12",
+    "theta": "49/48",
+    "theta_minus_one": "1/48",
+    "strict_high_frequency_summability": true,
+    "H1_order_condition": true,
+    "strict_absorption_condition": true
+  },
+  "uniform_norm_example": {
+    "n": 4,
+    "m": "5/2",
+    "q": 2,
+    "input_power": "13/18",
+    "defect_power": "5/18"
+  },
+  "invalid_scaling_only_choice": {
+    "n": 4,
+    "m": "5/2",
+    "p": "5/4",
+    "lambda": "22/57",
+    "theta": "56/57",
+    "theta_minus_one": "-1/57",
+    "strict_high_frequency_summability": false,
+    "H1_order_condition": false,
+    "strict_absorption_condition": false
+  },
+  "critical_case_outside_the_dyadic_proof": {
+    "n": 4,
+    "m": "3",
+    "p": "4/3",
+    "lambda": "1/3",
+    "theta": "1",
+    "theta_minus_one": "0",
+    "strict_high_frequency_summability": false,
+    "H1_order_condition": true,
+    "strict_absorption_condition": false
+  },
+  "general_alpha_choice": {
+    "p": "alpha/4 + 1",
+    "strict_summability_margin": "alpha*(2-alpha)/4",
+    "range": "0 < alpha < 1"
+  },
+  "circle_gram_eigenvalues": {
+    "1/2": 1,
+    "1/4": 2
+  },
+  "product_gram_eigenvalues": {
+    "1/4": 1,
+    "1/16": 4,
+    "1/8": 4
+  }
+}

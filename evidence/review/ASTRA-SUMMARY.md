@@ -1,0 +1,11 @@
+# Independent blind referee summary
+
+An OpenAI Codex session using GPT-6.2 Astra inspected the candidate PDF and TeX, Burago–Qiu's original Part I and Haslhofer v3. The referee received no earlier review, expected verdict, audit script or audit output. It judged the \(C^{2,\alpha}\) theorem and \(C^3\) corollary supportable as written with expanded explanations.
+
+The referee independently derived the product curvature linearization, squared-circle moment constants and smooth kernel classification. It checked the weak \(W^{1,p}\)-to-\(W^{-1,p}\) elliptic inverse, all nine image blocks and the passive-variable estimates, the Banach slice with its naturality and smoothness, the moving-kernel projection and the exponent inequalities. The adversarial tests used concentrated and high-frequency tensors and a tensor varying separately along the two factors. The tests distinguished the nonnegative-curvature hypothesis in the quadratic \(L^1\) estimate from the linear estimates. They also explained why isotropic derivative gain would be false and why the stated interpolation proof stops short of \(C^2\).
+
+The separate \(C^7\) appendix omitted a passage from coercivity for smooth products to the finite-regularity Sobolev representative. The referee supplied a limiting argument. The preprint omits that \(C^7\) route and uses the limiting argument in the shorter \(C^9\) comparison within the \(L^2\) framework. The main Hölder proof uses smooth representatives, so it is independent of that passage.
+
+The referee did not run either evidence script. This AI review does not constitute human peer review.
+
+The subsequent extension review independently checked arbitrary-dimensional interpolation, the kernel with all coclosed forms, the finite-factor rigidity induction, and the exact curvature numerator. The quantitative estimate uses the worst negative sectional curvature among all planes at each point. The reviewer gave a counterexample for the originally marked mixed planes and a binary-tree argument that controls the full product residual across all prescribed factors. The reviewer did not see the author or provenance of the extension material, its final section, or the finite checks.

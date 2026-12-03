@@ -1,0 +1,12 @@
+# Prior-art search summary
+
+A local search and an independent OpenAI Codex search, both recorded on 3 December 2026, found no public result lowering the neighborhood norm in Burago–Qiu, Theorem I.3.1, to \(C^{2,\alpha}\), \(C^3\), or \(C^7\) under the same hypotheses. The authors of that preprint, whose version record listed v1 only, discuss \(C^7\) and \(C^3\) as open. The present theorem concerns smooth perturbations of a fixed smooth Killing-free product.
+
+The searches covered the recent arXiv math.DG lists, indexed citations, source and attachment links, author pages, GitHub, public MathOverflow and X indices and blog search. The Diderot scan covered 50 public landing pages and inspected the text and embedded supplements of 10 potentially relevant compilations or geometry-related documents. Citation indices lacked comprehensive coverage for the recent preprint. The searches did not cover private materials or every Diderot PDF.
+
+Earlier work includes the analytic-deformation obstruction of Bourguignon–Deschamps–Sentenac (1972, Theorem 7.8), and splitting results under additional hypotheses. The contemporary Brendle–Hung construction (arXiv:2608.19068v2) and Cavenaghi–Georgiev–Sperança construction (arXiv:2612.00352v1) concern positive curvature from the round product setting. In Burago–Qiu itself the nearest antecedent is the \(C^{12}\) neighborhood theorem, with its mixed-curvature formula, zero mean, kernel characterization and \(L^2\) block inverse.
+
+[Burago–Qiu v1](https://arxiv.org/html/2612.00394v1) · [Bourguignon–Deschamps–Sentenac](https://doi.org/10.24033/asens.1229) · [Brendle–Hung v2](https://arxiv.org/abs/2608.19068v2) · [Cavenaghi–Georgiev–Sperança v1](https://arxiv.org/abs/2612.00352v1)
+## Release check (3 December 2026, Singapore time)
+
+The public arXiv math.DG listings and cross-listings for 1–3 December, the arXiv version history, public Diderot entries most recently dated 1–3 December, and the two authors’ public publication pages were checked again. No same or stronger result on lowering the neighborhood threshold or on the stated quantitative estimate was found in these sources. The submission history still listed Burago–Qiu v1 only. This search covers the public listings, item pages and indexes consulted. [arXiv listings](https://arxiv.org/list/math.DG/recent?show=250) · [Burago–Qiu](https://arxiv.org/abs/2612.00394) · [Diderot](https://projectdiderot.com/sitemap.xml) · [Qiu](https://hongdaqiu.github.io/#publications) · [Burago](https://pure.psu.edu/en/persons/dmitri-burago/)

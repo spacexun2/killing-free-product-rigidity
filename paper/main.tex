@@ -1,0 +1,1118 @@
+% Intended arXiv primary classification: math.DG
+\documentclass[11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amsthm,amssymb}
+\usepackage[hidelinks]{hyperref}
+\newtheorem{theorem}{Theorem}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{lemma}{Lemma}[section]
+\numberwithin{equation}{section}
+\DeclareMathOperator{\Hess}{Hess}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Sym}{Sym}
+\DeclareMathOperator{\im}{im}
+\DeclareMathOperator{\Id}{Id}
+\DeclareMathOperator{\diver}{div}
+\newcommand{\Lie}{\mathcal L}
+\newcommand{\R}{\mathbb R}
+\newcommand{\av}{\mathop{\mathrm{Av}}\nolimits}
+\setlength{\emergencystretch}{1.5em}
+\title{Quantitative local rigidity of product metrics\\without Killing fields}
+% BEGIN BLIND OMIT
+\author{Xiang Qiu\\ {\small Independent researcher}}
+% END BLIND OMIT
+\date{}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+On \(S^2\times S^2\), a smooth nonnegatively curved metric sufficiently
+\(C^{2,\alpha}\)-close to a product of Killing-free metrics is isometric
+to a product, for each \(0<\alpha<1\). In particular \(C^3\) closeness
+suffices, answering a question of Burago and Qiu. More generally, on a
+finite product of closed connected Killing-free factors we estimate the
+error \(r\) from a product in a near-identity gauge. For every
+\(1<q<\infty\), its \(L^q\) norm to the power \(q\) is bounded by
+\(C\|r\|_{C^{2,\alpha}}^{q-1}\) times the integral of the negative
+part of the least sectional curvature. The proof uses an order-zero
+estimate for mixed curvature and an exact identity for its numerator.
+A decomposition over successive bipartitions controls the errors within
+each group of factors in the same gauge.
+\end{abstract}
+
+\section{Introduction}
+
+Burago and Qiu proved local product rigidity in a \(C^{12}\)
+neighborhood of a Killing-free product on \(S^2\times S^2\). They ask:
+``We do not know whether \(C^7\)-closeness suffices. Even worse for
+\(C^3\)-closeness.'' \cite[Introduction and Part I, \S1]{BQ}
+We prove rigidity in every fixed \(C^{2,\alpha}\) topology with
+\(0<\alpha<1\), hence in \(C^3\). The distinction between a neighborhood
+of a given product and the space of all metrics matters in Hopf's
+question. Brendle and Hung construct a positively curved metric on
+\(S^2\times S^2\) \cite[Theorem 1.1]{BH}.
+Bourguignon, Deschamps and Sentenac had obtained obstructions for
+finite jets of deformations and for analytic paths
+\cite[Theorems 7.5 and 7.8]{BDS}. Here the conclusion concerns each
+smooth metric in a neighborhood, with no assumption on a path to it.
+
+% BEGIN BLIND OMIT
+\paragraph{Evidence.}
+This preprint presents an AI-generated written proof. Separate AI sessions
+checked the arguments without being supplied with a desired verdict.
+There has been no line-by-line review by a human expert. The computational
+checks concern finite algebraic identities only.
+% END BLIND OMIT
+
+Let \(M=\prod_{i=1}^k M_i\), \(k\ge2\), with the factors labeled.
+Throughout, each \((M_i,g_i)\) is smooth, closed, connected, of positive
+dimension, and admits no nonzero Killing field. Write
+\(g_0=\bigoplus_i g_i\). Tensor norms without a metric subscript use
+\(g_0\), or a fixed equivalent finite-atlas norm. Define
+\begin{equation}\label{eq:defect}
+ \kappa_g(z)=\max\{0,-\min_{\sigma\in\mathrm{Gr}_2(T_zM)}
+                          \sec_g(\sigma)\},\qquad
+ D(g)=\int_M\kappa_g\,dV_g .
+\end{equation}
+The minimum ranges over all two-planes. This makes \(D\) invariant under
+pullback and allows its use before the gauge has been selected.
+
+\begin{samepage}
+\begin{theorem}[Quantitative product rigidity]\label{th:quant}
+Fix \(g_0\) as above, \(0<\alpha<1\), and \(1<q<\infty\). Choose an
+auxiliary \(p\) with \(1<p<2-2/(2+\alpha)\) and \(p\le q\).
+There are \(\varepsilon>0\) and \(C<\infty\) such that every smooth
+metric \(g\) with \(e_0=\|g-g_0\|_{C^{2,\alpha}}<\varepsilon\)
+admits a smooth diffeomorphism \(\phi\) close to the identity and smooth
+metrics \(a_i\) on the prescribed \(M_i\). With
+\(a=\bigoplus_i a_i\) and \(r=\phi^*g-a\), one has
+\begin{align}
+ \|a-g_0\|_{C^{2,\alpha}}+\|r\|_{C^{2,\alpha}}&\le C e_0,
+       \label{eq:bound1}\\
+ \|r\|_{L^q}^q&\le C\|r\|_{C^{2,\alpha}}^{q-1}D(g).
+       \label{eq:bound2}
+\end{align}
+The diffeomorphism satisfies a \(C^{3,\alpha}\) bound by \(Ce_0\) in
+an identity chart. There is no curvature sign hypothesis.
+\end{theorem}
+\end{samepage}
+
+\begin{theorem}[Rigidity]\label{th:rigid}
+For each fixed \(0<\alpha<1\), every smooth \(g\) sufficiently
+\(C^{2,\alpha}\)-close to \(g_0\) with \(\sec_g\ge0\) is, after
+a near-identity diffeomorphism, a product on the prescribed factors.
+\end{theorem}
+Indeed \(D(g)=0\) in Theorem~\ref{th:quant}, and a smooth tensor of
+zero \(L^q\) norm vanishes everywhere. Conversely \(D(g)=0\) implies
+\(\sec_g\ge0\) by continuity. An exact product may have \(D(g)>0\)
+if a factor has a negatively curved plane.
+
+\begin{corollary}\label{cor:sphere}
+For two Killing-free metrics on \(S^2\) and each fixed \(0<\alpha<1\),
+their product has a \(C^{2,\alpha}\) neighborhood, and in particular a \(C^3\)
+neighborhood, in which every smooth nonnegatively curved metric is
+isometric to a product. Neither neighborhood contains a metric of
+strictly positive sectional curvature.
+\end{corollary}
+The bound of \(C^{2,\alpha}\) by \(C^3\) on a finite atlas follows from
+the mean value inequality. Each point of a nontrivial Riemannian
+product has a flat mixed plane.
+
+\subsection{Relation to Burago--Qiu}
+This work began with the regularity question posed in the introduction
+of \cite{BQ}, and the proof follows their overall strategy.
+The linearized mixed curvature, its vanishing integral, its smooth
+kernel modulo product and Lie derivatives, and the block construction
+of its right inverse in \(L^2\) come from \cite[Part I, \S\S2--3,
+in particular Lemma I.3.2]{BQ}. The variational antecedents include
+the formula in \cite[(3.12)]{BDS}, the reduced-kernel argument in
+\cite[Theorem 5.3]{BDS}, and its use in the first-order step of
+\cite[\S7.6]{BDS}. We combine one-sided
+curvature information with an estimate transverse to this kernel.
+Two estimates change the regularity threshold. The integrated
+nonlinear term retains a low-order norm of \(r\), which improves even the
+\(L^2\) argument. Then an \(L^p\) inverse at \(p\) just above one makes the
+supremum estimate, which costs two derivatives, enter with the small
+power \(p-1\). We establish uniformity as the product varies, use an
+oblique projection to work on a fixed complement, and normalize by an
+affine H\"older slice without losing derivatives of the input metric.
+An exact curvature numerator yields the quantitative estimate. The
+choice of all planes in \eqref{eq:defect} and the treatment of all the
+labeled factors will be justified below.
+We give self-contained derivations of the first variation, the
+zero-average identity, the kernel lemma, and the block right inverse,
+so Theorem~\ref{th:rigid} specialized to \(S^2\times S^2\) also gives
+another derivation of \cite[Theorem I.3.1]{BQ}.
+
+\paragraph{The intermediate \(C^9\) estimate.}
+In dimension four, Step 5 of \cite[Part I, \S3]{BQ} uses the
+\(H^5\) bound for \(C^2\) and interpolates against \(H^9\).
+Its product-adapted \(H^s\) slice uses \(C^{s+3}\) input. Keep that slice,
+take \(s=6\), and put \(x=\|r\|_2,\ y=\|r\|_{H^6}\).
+For \(\sec\ge0\), the numerator estimate in Section~\ref{sec:num} gives
+\(\|F_ar\|_1\le C\|\nabla^a r\|_{2,a}^2\). Integrating by parts here
+gives
+\(\|\nabla^a r\|_{2,a}^2
+ =\langle r,(\nabla^a)^*\nabla^a r\rangle_{2,a}
+ \le Cx\|r\|_{H^2}\) using the \(C^2\) bound on \(a\).
+On cutoff charts, Fourier Cauchy--Schwarz below and above radius
+\(R\ge1\) bounds \(\|r\|_{C^2}\) by \(C(xR^4+yR^{-2})\).
+Indeed the squared multiplier integrals are bounded by \(CR^8\) and
+\(CR^{-4}\), respectively, the latter with weight
+\((1+|\xi|^2)^{-6}\). Thus \(\|r\|_{C^2}\le Cx^{1/3}y^{2/3}\),
+while Hilbert-scale interpolation gives \(\|r\|_{H^2}\le
+Cx^{2/3}y^{1/3}\). Moving-normal \(L^2\) coercivity gives
+\(x^2\le C\|r\|_{C^2}x\|r\|_{H^2}\le Cx^2y\).
+Small \(C^{6+3}\) input forces \(r=0\).
+
+Here the Sobolev slice produces \(a,r\in H^6\). To justify coercivity
+at this regularity, approximate \(a\) by smooth products in \(H^6\)
+and \(r\) by smooth tensors in \(H^2\). The projected estimate
+\eqref{eq:arbitrary} below at \(p=2\) passes to the limit: \(a_j\to a\)
+in \(C^2\), the projections converge in \(L^2\) operator norm by
+\eqref{eq:oblique}, and the tensor curvature operators converge
+\(H^2\to L^2\). The slice of \cite[Part I, \S3, Step 5(a)]{BQ} makes
+\(r\) orthogonal in \(L^2(a)\) to product tensors and Lie derivatives
+(the product component of the divergence pairs to zero against every
+product field). Thus
+\[
+ \|r\|_{2,a}^2=\langle r,\mathcal P_a r\rangle_{2,a}
+ \le\|r\|_{2,a}\|\mathcal P_a r\|_{2,a}
+ \le C\|r\|_{2,a}\|F_a r\|_{L^2(Z_a)} .
+\]
+For the last inequality, use the limiting projected estimate and
+uniform equivalence of the fixed and moving \(L^2\) norms.
+This gives the asserted coercivity. Once \(r=0\), the two parallel
+factor projections transported to the smooth input metric satisfy a
+linear first-order parallelism equation with smooth coefficients and
+hence are smooth. The global parallel splitting on this simply
+connected compact four-manifold gives smooth sphere factors by the
+de Rham decomposition theorem \cite[no.~7]{deRham}.
+
+\section{Mixed planes and their linearized curvature}\label{sec:linear}
+For a bipartition write \(N=N_1\times N_2\), \(a=a_1\oplus a_2\),
+\(d_i=\dim N_i\), \(\nabla=\nabla^a\). A mixed pair has
+\(X\in TN_1,\ Y\in TN_2\). Let \(Z_a\) denote the product over the
+base of the two factor unit spheres, with probability measure on each
+sphere and Riemannian density \(dV_a\) on the base. All integrals use
+densities, so orientability is unnecessary. We use the convention
+\(R(X,Y)=[\nabla_X,\nabla_Y]-\nabla_{[X,Y]}\), with sectional
+numerator \(g(R^g(X,Y)Y,X)\). For a symmetric two-tensor \(h\) set
+\begin{equation}\label{eq:linear}
+ H_a(h;X,Y)=(\nabla^2_{X,Y}h)(X,Y)
+ -\tfrac12(\nabla^2_{X,X}h)(Y,Y)-\tfrac12(\nabla^2_{Y,Y}h)(X,X).
+\end{equation}
+Let \(\mathcal F_a h\) be its separate polarization in the two pairs of
+arguments, a section of \(\Sym^2 T^*N_1\otimes\Sym^2 T^*N_2\).
+The sectional variation \(F_a h\) on a mixed plane equals \(H_a\) on
+unit mixed pairs. For general nonzero \(X,Y\) the relation is
+\(H_a(h;X,Y)=|X\wedge Y|_a^2 F_a h(\mathrm{span}(X,Y))\).
+Indeed twice the variation of the connection with last index lowered
+is \(\nabla_u h(v,w)+\nabla_v h(u,w)-\nabla_w h(u,v)\). Differentiate
+curvature in product normal coordinates. The terms from the variation
+of the area and from lowering the output vanish because \(R^a(X,Y)=0\).
+The mixed derivatives commute for the same reason. This gives
+\eqref{eq:linear}.
+
+In blocks \(h=(b,c,d)\), with \(c(X,Y)=h(X,Y)\), put
+\(S_i=\operatorname{sym}\nabla_i\) on one-forms, symmetrizing with
+weight \(1/2\). Suppressing identity operators on the passive index,
+\begin{equation}\label{eq:blocks}
+ \mathcal F_a h=S_1S_2c-\tfrac12\Hess_1 d-\tfrac12\Hess_2 b .
+\end{equation}
+For \(1\le l<\infty\), the angular \(L^l\) norm of the evaluation of
+a separately symmetric tensor is a norm: zero evaluation implies zero
+tensor by two polarizations. Finite-dimensional norm equivalence in
+orthonormal frames gives pointwise comparison with its tensor norm,
+uniform in the base, depending only on \(d_1,d_2,l\). Consequently we
+may freely compare \(\|\mathcal F_a h\|_{L^l(a)}\) and
+\(\|F_a h\|_{L^l(Z_a)}\).
+
+The directional second moment on the \(i\)th sphere is \(a_i^{-1}/d_i\).
+Averaging \eqref{eq:linear} over both spheres therefore gives
+\[
+ \frac{1}{d_1d_2}
+ \left(\diver_1\diver_2 c
+       -\tfrac12\tr_1\nabla_1^2\tr_2 d
+       -\tfrac12\tr_2\nabla_2^2\tr_1 b\right).
+\]
+Every term integrates to zero on the closed factors. In particular
+\begin{equation}\label{eq:mean}
+ \int_{Z_a}F_a h=0,\qquad
+ \|F_a h\|_1=2\int_{Z_a}(F_a h)^- ,
+ \quad u^-=\max(0,-u).
+\end{equation}
+
+\section{The smooth kernel on two factors}\label{sec:kernel}
+We give the kernel calculation in full, extending
+\cite[Part I, Lemma I.3.2]{BQ} from spheres to closed connected
+Killing-free factors. In this section all sections and metrics are
+smooth. The following operators act in one factor at a time. On a
+single factor let \(S=\operatorname{sym}\nabla\), with
+\(S^*=-\diver\). Let \(\Delta=d^*d\) on functions, let \(\mu\) send a
+function to its volume mean as a constant function, and put
+\[
+ G=(\Delta+\mu)^{-1},\qquad E=dGd^*,\qquad Q=(S^*S)^{-1}S^* .
+\]
+The absence of boundary gives these adjoints by integration by parts.
+Connectedness makes the scalar nullspace precisely the constants. The
+kernel of \(S\) consists of the metric duals of Killing fields and is
+zero. Ellipticity and the trivial kernels give the indicated inverses
+(the weak form and bounds are proved in Section~\ref{sec:inverse}).
+The exact part of a one-form is \(E\omega\), since \(d^*\omega\) has
+mean zero. The complementary form is coclosed, including any harmonic
+component. Introduce the three spaces and their projections
+\begin{equation}\label{eq:proj}
+\begin{array}{c|ccc}
+ &\mathcal A&\mathcal B&\mathcal W\\ \hline
+ \text{space}&\im\Hess&S(\ker d^*)&\ker S^*\\
+ \text{projection}& SEQ&S(1-E)Q&1-SQ .
+\end{array}
+\end{equation}
+Indeed \(QS=1\), \(E^2=E\) and \(S^*(1-SQ)=0\). The projections
+annihilate one another and sum to the identity. The direct sum
+allows the first two summands to be nonorthogonal.
+On a product the projections in different variables commute. Block
+notation such as \(\mathcal B_1\mathcal B_2\) means the image of the
+two successive projections on smooth sections, with no restriction to
+finite sums of separated tensors.
+
+\begin{lemma}\label{lem:kernel}
+Let \(P\) consist of the tensors \(v_1(z_1)\oplus v_2(z_2)\). On
+smooth symmetric tensors the kernel of \(F_a\) consists exactly of
+\(v+\Lie_Xa\), with \(v\in P\) and \(X\) smooth.
+\end{lemma}
+\begin{proof}
+For \(X^\flat=(u,v')\), the Lie derivative has blocks
+\(2S_1u,\ d_2u+d_1v',\ 2S_2v'\), in the natural order of indices.
+In \eqref{eq:blocks}, the contributions of \(d_2u\) and \(d_1v'\)
+cancel those of the opposite Hessians. Indeed derivatives and
+symmetrizations in different factors commute and \(S_i d_i=\Hess_i\).
+Each tensor in \(P\) is also killed.
+
+Conversely let \(h=(b,c,d)\) have zero evaluation on all mixed pairs.
+By polarization its tensor equation is \eqref{eq:blocks} with zero
+left side. First remove \(E_1c\) by subtracting the Lie derivative
+associated with \(v'=G_1d_1^*c\) in the second component. Next remove
+\(E_2(1-E_1)c\) by the first component \(u=G_2d_2^*(1-E_1)c\).
+All inverses here act componentwise in the passive fibers. The new
+mixed coefficient is coclosed in both variables. Its image under
+\(S_1S_2\) is in \(\mathcal B_1\mathcal B_2\), whereas the two Hessian
+terms have an \(\mathcal A\) index. Projecting onto
+\(\mathcal B_1\mathcal B_2\), then applying \(Q_1Q_2\), gives \(c=0\).
+
+Apply \(1-P_{\mathcal A_2}\) to the remaining equation.
+The tensor \((1-P_{\mathcal A_2})d\) has zero Hessian in the first
+variable. Each of its components at a fixed second point is constant
+in the first variable: trace the Hessian and integrate the scalar
+Laplacian equation on the closed connected factor. Similarly
+\((1-P_{\mathcal A_1})b\) is independent of the second point. Subtract
+these two product tensors. Now \(b=\Hess_1\eta,\ d=\Hess_2\theta\)
+with smooth normalized factor potentials, obtainable by tracing and
+applying \(-G_i\). The equation implies
+\(\Delta_1\Delta_2(\eta+\theta)=0\). On functions with zero means
+in both variables, \(G_1G_2\) inverts \(\Delta_1\Delta_2\).
+Consequently \((1-\mu_1)(1-\mu_2)(\eta+\theta)=0\), so
+\(\eta+\theta=f_1(z_1)+f_2(z_2)\). The field with lowered components
+\((d_1\eta,d_2\theta)/2\) now has diagonal Lie blocks \(b,d\) and
+mixed block \(d_1d_2(\eta+\theta)/2=0\). Restoring the pieces removed
+above proves the lemma. Connectedness is essential here: otherwise a
+factor average must first retain one constant for each component.
+\end{proof}
+
+\section{A uniform right inverse on the image}\label{sec:inverse}
+Fix \(1<l<\infty\), with \(1/l+1/l'=1\). In the weak estimates the
+Sobolev spaces and duality pairings are fixed using a smooth reference
+metric. Negative order means \(W^{-1,l}=(W^{1,l'})^*\), with the
+natural bundle identifications. We prove uniform bounds at smooth
+products near a fixed Killing-free one in \(C^1\).
+
+\begin{lemma}\label{lem:weak}
+On each factor \(Q:L^l\to W^{1,l}\) is uniformly bounded, the inverse
+of \(\Hess\) on its image with mean-zero output maps \(L^l\) boundedly
+to \(W^{2,l}\), and the three projections in \eqref{eq:proj} are
+bounded on \(L^l\), uniformly in that neighborhood.
+\end{lemma}
+\begin{proof}
+At the smooth reference factor the symbol quadratic form of \(S^*S\)
+is \((|\xi|^2|u|^2+|\langle\xi,u\rangle|^2)/2\). The elliptic
+parametrix of order \(-2\) on the closed manifold maps \(W^{-1,l}\)
+to \(W^{1,l}\). Its left and right remainders are smoothing and compact
+on the respective spaces. See \cite[Lecture I, (3.28),
+(4.5)--(4.10) and \S8]{Taylor} for the symbol estimates, parametrix
+and passage to manifolds. Thus \(S^*S\) is Fredholm between the stated
+spaces. A weak kernel element on \(W^{1,l}\), and a cokernel element
+viewed as a distributional null vector of the transpose on
+\(W^{1,l'}\), are both smooth by that parametrix. Only now test each
+against itself in the smooth weak equation: its symmetrized derivative
+vanishes. Killing-freeness kills both nullspaces. The bounded inverse
+theorem gives an isomorphism on the weak scale.
+
+Use the weak operator for a nearby metric \(a_i\), with pairing
+\(\int\langle S_{a_i}u,S_{a_i}v\rangle_{a_i}\,dV_{a_i}\).
+In fixed charts \(S_{a_i}\) involves the first derivatives of \(u\)
+and Christoffel symbols times \(u\). All coefficients of this bilinear
+form, including the density, change by \(O(\|a_i-g_i\|_{C^1})\).
+H\"older's inequality controls the operator norm of the perturbation
+\(W^{1,l}\to W^{-1,l}\) by the same quantity. A Neumann series gives a
+uniform inverse. The functional
+\(v\mapsto\int\langle T,S_{a_i}v\rangle_{a_i}\,dV_{a_i}\)
+has norm at most \(C\|T\|_l\). Solving for \(u\) gives \(QT\) with the
+claimed bound. In particular the nearby smooth factors are Killing-free.
+
+The fixed scalar operator \(\Delta+\mu:W^{2,l}\to L^l\) is an
+isomorphism by the same elliptic Fredholm argument and the scalar
+constant kernel of \(\Delta\). Its coefficients and the mean functional
+change in this operator norm by \(O(\|a_i-g_i\|_{C^1})\). Thus the
+inverse \(G\) stays bounded. On \(T=\Hess f\) with \(\mu f=0\), the
+inverse is \(-G\tr T\), since \(\tr\Hess f=-\Delta f\).
+Moreover \(E=dGd^*\) is bounded \(W^{1,l}\to W^{1,l}\), which is
+where it acts after \(Q\). Combining these bounds proves the projection
+estimates. For smooth coefficients each of these maps preserves
+smoothness by elliptic regularity.
+\end{proof}
+
+Let \(H_i^{-1}\) denote the preceding mean-zero inverse on
+\(\mathcal A_i\), and write \(P_{A_i},P_{B_i}\) for the first two
+projections in \eqref{eq:proj}. For a smooth \(T\in\im\mathcal F_a\)
+define \(\Phi_a T=(b,c,d)\) by
+\begin{align*}
+ d&=-2H_1^{-1}P_{A_1}T,&
+ b&=-2H_2^{-1}(1-P_{A_1})P_{A_2}T,\\
+ c&=Q_1Q_2P_{B_1}P_{B_2}T .
+\end{align*}
+The contribution through \(d\) recovers all of \(AA,AB,AW\).
+The contribution through \(b\) recovers \(BA,WA\), and that through \(c\) recovers
+\(BB\), since \(SQ\) fixes \(\mathcal B\). The three remaining blocks
+\(BW,WB,WW\) vanish on the image: the first term of \eqref{eq:blocks}
+has both indices in \(\im S\) and each diagonal term has an \(A\)
+index. This proves the exact right-inverse identity.
+
+For completeness, let \(K_1\) be any one of the bounded
+first-factor operators just used, followed when appropriate by
+\(W^{j,l}\hookrightarrow L^l\). At each fixed \(z_2\) apply it to the
+finitely many components in an orthonormal basis of the passive
+fiber. Equivalence of finite-dimensional norms makes the bound
+independent of this basis. Integration gives
+\[
+ \int_{N_2}\|K_1T(\cdot,z_2)\|_{l,N_1}^l\,dV_{a_2}
+ \le C^l\int_{N_2}\|T(\cdot,z_2)\|_{l,N_1}^l\,dV_{a_2}.
+\]
+Apply the same argument in the opposite order for a second operator
+on \(N_2\). On smooth sections all passive derivatives commute in
+local passive frames with the active operator, giving joint smoothness.
+Consequently
+\begin{equation}\label{eq:rightinv}
+ \mathcal F_a\Phi_a T=T,\qquad \|\Phi_a T\|_l\le C_l\|T\|_l .
+\end{equation}
+
+\section{An affine divergence slice and product subtraction}\label{sec:slice}
+Return to the full labeled product. Write \(\delta_0=-\diver_{g_0}\)
+on symmetric tensors, with one-form output. The complete product and
+every subproduct are Killing-free: the \(ii\) component of the Killing
+equation is the factor Killing equation for the \(i\)th component of the
+field when the other variables are fixed.
+The slice theorem for metrics is due to Ebin and Palais
+\cite[Theorem 7.4]{Ebin}. Haslhofer \cite[Theorem 3.1 and Remark 3.2]{Has}
+records the affine slice for smooth metrics in a \(C^{2,\alpha}\)
+neighborhood and the attribution of the affine construction to Palais.
+We give the norm estimate needed here.
+
+\begin{lemma}\label{lem:slice}
+For smooth \(g\) sufficiently \(C^{2,\alpha}\)-close to \(g_0\), a
+smooth diffeomorphism \(\phi\) satisfies
+\[
+ \delta_0(\phi^*g-g_0)=0,\qquad
+ \|\phi-\Id\|_{C^{3,\alpha}}+\|\phi^*g-g_0\|_{C^{2,\alpha}}
+ \le C\|g-g_0\|_{C^{2,\alpha}}.
+\]
+Diffeomorphism norms here use local identity charts.
+\end{lemma}
+\begin{proof}
+Use the inverse \(\psi=\phi^{-1}\) as unknown and solve the conjugated
+equation of Biquard \cite[\S2.9, (2.9.6)--(2.9.7)]{Biq},
+\begin{equation}\label{eq:inversegauge}
+ \mathcal G(X,g)=\delta_{\psi^*g_0}g=0,\qquad
+ \psi(z)=\exp_z^{g_0}X(z).
+\end{equation}
+Take \(X\) in a ball about zero in \(C^{3,\alpha}(TM)\).
+For \(g\), take an open ball about \(g_0\) in
+\(C^{2,\alpha}(\Sym^2T^*M)\) of positive definite tensors.
+The target is \(C^{1,\alpha}(T^*M)\). Small \(C^1\) norm ensures that
+\(\psi\) is a local diffeomorphism isotopic through local
+diffeomorphisms to the identity, hence a diffeomorphism of the compact
+manifold. The pointwise exponential and the coefficients of \(g_0\)
+are smooth fixed functions. In coordinates the coefficients of
+\(s=\psi^*g_0\) are products of \(g_0(\psi)\) and first derivatives
+of \(\psi\). In the same chart,
+\[
+ (\delta_sg)_j=-s^{il}
+ \bigl(\partial_i g_{lj}-\Gamma(s)^k_{il}g_{kj}
+                         -\Gamma(s)^k_{ij}g_{lk}\bigr).
+\]
+Multiplication in H\"older spaces, pointwise matrix inversion and
+substitution in smooth fixed functions give a smooth map between these
+Banach spaces. In particular no composition of the rough parameter
+\(g\) with an unknown diffeomorphism is differentiated.
+
+At \(X=0,\ g=g_0\), differentiate \(\delta_s s=0\). The derivative in
+the metric slot at fixed input tensor is \(-\delta_0\dot s\), so
+\(D_X\mathcal G(0,g_0)X=-\delta_0\Lie_Xg_0
+=-2S_0^*S_0X^\flat\).
+After the fixed bundle identification this is an elliptic isomorphism
+\(C^{3,\alpha}\to C^{1,\alpha}\): the smooth kernel and cokernel
+vanish as in Lemma~\ref{lem:weak}, and global Schauder regularity on
+the closed manifold gives the two-derivative estimate
+\cite[Lemma 2.2.4, (2.2.5)]{Biq}.
+Equivalently apply its smooth elliptic inverse, of order \(-2\), on
+the nonintegral H\"older scale \cite[Lecture I, \S\S3--4]{Taylor}.
+The Banach implicit-function theorem gives a \(C^1\) solution map
+\(g\mapsto X\) vanishing at \(g_0\). Its derivative is bounded on a
+smaller ball by continuity at the center. Integration on the line
+segment from \(g_0\) gives the claimed linear bound for \(X\).
+
+In local charts \(D\phi=(D\psi\circ\phi)^{-1}\). Differentiate
+\(\psi\circ\phi=\Id\) twice and three times: the new highest
+derivative of \(\phi\) is multiplied by \(D\psi\circ\phi\).
+The remaining terms have at least one derivative of \(\psi-\Id\) or of
+\(\phi-\Id\). Uniform bounds for the inverse matrix and
+\([u\circ\phi]_\alpha\le [u]_\alpha\operatorname{Lip}(\phi)^\alpha\)
+give \(\|\phi-\Id\|_{C^{3,\alpha}}\le C\|X\|_{C^{3,\alpha}}\),
+including order zero by the identity for the inverse. Naturality gives
+\(\phi^*(\delta_{\psi^*g_0}g)=\delta_0(\phi^*g)\).
+The pullback of \(g-g_0\) has norm bounded by a uniform multiple of
+its input norm by the product and chain rules. The pullback of the
+fixed smooth \(g_0\) differs from \(g_0\) by at most
+\(C\|\phi-\Id\|_{C^{3,\alpha}}\). This proves the tensor bound.
+
+For smooth \(g\), the coordinate equations \eqref{eq:inversegauge}
+are quasilinear, linear in \(D^2\psi\), with coefficients smooth in
+the coordinates, \(\psi,D\psi,g\) and lower-order terms involving
+\(Dg\). Up to sign and bundle identification the principal symbol at
+the base is strongly elliptic as in Lemma~\ref{lem:weak}, so it
+remains elliptic near the small solution. After differentiating the
+equation locally, \(D\psi\) solves a linear elliptic system with leading
+coefficients in \(C^{2,\alpha}\) and right side in \(C^{1,\alpha}\)
+at the initial regularity (including derivatives of coefficients
+times \(D^2\psi\)). Interior Schauder estimates on smaller balls give
+one more derivative. Iteration with the smooth data gives every
+order. This argument may equivalently use difference quotients at
+each step. Thus \(\psi,\phi\) and \(\phi^*g\) are smooth.
+\end{proof}
+
+Let \(\mu_i^0=dV_{g_i}/\operatorname{vol}(M_i,g_i)\). For the fixed
+splitting let \(\pi^0 h\) discard off-diagonal blocks and average the
+\(ii\) block over all variables other than \(i\) with the product of
+these fixed probabilities. It is the fixed \(L^2(g_0)\) orthogonal
+projection onto one-factor product deformations. Put
+\begin{equation}\label{eq:representative}
+ h=\phi^*g-g_0,\qquad a=g_0+\pi^0h,\qquad r=h-\pi^0h .
+\end{equation}
+Positive definiteness of the factors follows by smallness, and
+averaging is bounded in the fixed H\"older norm (differentiate on the
+retained variables and average differences for the seminorm).
+This proves \eqref{eq:bound1}. Averaging component \(i\) of
+\(\delta_0h=0\) over the omitted variables kills each omitted
+divergence by closedness, leaving precisely the factor divergence of
+\((\pi^0h)_{ii}\). Consequently
+\begin{equation}\label{eq:normal}
+ \delta_0r=0,\qquad \pi^0r=0 .
+\end{equation}
+
+\section{Coercivity on a fixed complement}\label{sec:coerc}
+For this section consider two grouped factors of a fixed product and
+use \(\pi_P\) for the two-factor version of \(\pi^0\). Write \(P\)
+for its closed range on the scale in use. Define the analogous
+fixed product projection on vector fields by averaging each tangent
+component over the opposite factor. Let \(\Pi\) be the complementary
+projection, and let \(V=\im\Pi\).
+Fixed averages are bounded on \(L^l\) by Jensen's inequality and
+on \(W^{1,l'}\) by differentiation in the retained variable. The
+fixed self-adjoint projections thus extend by transpose to \(W^{-1,l}\).
+
+Fix \(1<l<\infty\). Consider the bounded maps
+\begin{align*}
+ D_0u&=(\Pi\delta_0^\sharp u,\ \pi_Pu),&
+        D_0:L^l&\longrightarrow (V\cap W^{-1,l})\times(P\cap L^l),\\
+ T_a(X,v)&=\Lie_Xa+v,&
+        T_a:(V\cap W^{1,l})\times(P\cap L^l)&\longrightarrow L^l ,
+\end{align*}
+where the sharp is fixed. Distributionally,
+\(\ker D_0=\ker\delta_0\cap\ker\pi_P\). Indeed, if \(D_0u=0\),
+its divergence is a product distribution. Its pairing with any smooth
+product vector field \(Y\) equals
+\(\langle u,\Lie_Yg_0\rangle_0/2=0\), because the latter tensor is
+in \(P\). Such tests separate product distributions.
+
+At \(g_0\), \(D_0T_{g_0}\) has diagonal entries
+\(\delta_0^\sharp\Lie_{(\cdot)}g_0|_V\) and the identity. Its
+off-diagonal entries vanish: a product tensor has product divergence,
+and for \(X\in V\) each averaged diagonal Lie block vanishes by the
+zero average of that component of \(X\). The first diagonal operator
+is invertible on the full weak scale by the proof of
+Lemma~\ref{lem:weak} on the grouped product. It preserves product
+fields, and by formal self-adjointness commutes with their fixed
+orthogonal projection on smooth fields. Density and duality extend
+this commutation to the weak scale, so the inverse preserves \(V\).
+For a nearby product \(a\), the Lie derivative of \(a-g_0\) consists
+of terms linear in \(DX\) times \(a-g_0\) and in \(X\) times
+\(D(a-g_0)\). Hence the operator norm of \(T_a-T_{g_0}\) is at most
+\(C\|a-g_0\|_{C^1}\). Inverting \(D_0T_a\) by perturbation between
+the two fixed spaces defines
+\begin{equation}\label{eq:oblique}
+ \mathcal P_a=1-T_a(D_0T_a)^{-1}D_0 .
+\end{equation}
+This bounded projection fixes \(\ker D_0\), annihilates \(T_a\),
+and maps into \(\ker D_0\). Its complementary projection has image
+\(\im T_a\). The preceding inverse controls its norm and its
+dependence on \(a\) in operator norm.
+
+For a smooth \(u\), the smooth tensor \(u-\Phi_a\mathcal F_a u\) lies
+in the kernel in Lemma~\ref{lem:kernel}. A product vector component
+of any Lie field can be absorbed into its product tensor, since \(a\)
+is product. The difference therefore lies in \(\im T_a\). It follows
+from \eqref{eq:rightinv} and angular norm equivalence that
+\begin{equation}\label{eq:arbitrary}
+ \|\mathcal P_a u\|_l
+ =\|\mathcal P_a\Phi_a\mathcal F_a u\|_l
+ \le C_l\|\mathcal F_a u\|_l
+ \le C_l'\|F_a u\|_{L^l(Z_a)} .
+\end{equation}
+In particular \(\|u\|_l\le C_l'\|F_a u\|_l\) on the fixed normal
+space \eqref{eq:normal} for the two-factor splitting. The kernel
+classification enters only on smooth tensors. Smoothness and
+\(C^1\) closeness suffice for this operator estimate. The later
+comparison of second covariant derivatives with chart derivatives
+also requires a uniform \(C^2\) bound for \(a\).
+
+\section{Interpolation on the base manifold}\label{sec:interp}
+Let \(n=\dim M\), \(m=2+\alpha\), \(x=\|r\|_p\) and
+\(y=\|r\|_{C^{2,\alpha}}\), all on the fixed base. Choose
+\begin{equation}\label{eq:p}
+ 1<p<2-\frac2m .
+\end{equation}
+In particular \(1<p<2\) and \(m(1-p/2)>1\).
+For an output exponent \(q>1\), the choice
+\(p=\min\{q,1+\alpha/4\}\) is admissible, since
+\(m(2-(1+\alpha/4))-2=\alpha(2-\alpha)/4>0\).
+
+\begin{lemma}\label{lem:interp}
+With \(\lambda=(1+n/p-n/2)/(m+n/p)\), one has
+\[
+ \|r\|_{H^1(g_0)}\le Cx^{1-\lambda}y^\lambda .
+\]
+\end{lemma}
+\begin{proof}
+Choose finitely many charts with smaller relatively compact subcharts
+covering \(M\) and a smooth partition of unity supported in these
+subcharts. Extend each cutoff tensor component by zero in its chart.
+Leibniz' rule bounds its \(L^p\) and \(C^{2,\alpha}\) norms by
+\(Cx,Cy\). The extension keeps these bounds because the support has
+positive distance to the chart boundary. Recovering the tensor from
+the components costs a fixed constant in \(H^1\):
+transition functions and their derivatives through the required order are
+bounded on the compact overlaps, their Jacobian densities are
+comparable, and all differentiated transition terms involve lower
+derivatives of components. For input seminorms the same conclusion
+uses the smooth coordinate multipliers and the Lipschitz composition
+inequality. Thus it suffices to estimate a component \(v\) on
+\(\R^n\) including its first derivatives.
+
+Use an inhomogeneous smooth dyadic partition of the frequency
+space, with one low ball and annuli at \(2^j,\ j\ge0\).
+The annular convolution kernels are dilates of a Schwartz function
+with vanishing moments through order two, since its Fourier transform
+vanishes near zero. Subtracting the quadratic Taylor polynomial of
+\(v\) at the point of evaluation bounds its remainder at distance
+\(|z|\) by \(Cy|z|^{2+\alpha}\). Integrating the absolute kernel
+gives, with Young's inequality for the other bound,
+\[
+ \|\Delta_j v\|_\infty\le Cy\,2^{-mj},\qquad
+ \|\Delta_j v\|_p\le Cx .
+\]
+See also \cite[Lecture I, (3.32)--(3.33)]{Taylor} for the
+nonintegral H\"older scale. A smooth frequency cutoff equal to one on
+the block, differentiated \(s\) times and rescaled, gives by Young
+\(\|D^s\Delta_jv\|_b\le
+ C2^{j(s+n(1/a-1/b))}\|\Delta_jv\|_a\) for \(1\le a\le b\le\infty\).
+The low ball has the corresponding bound at unit scale.
+
+For one derivative in \(L^2\) the low sum costs
+\(Cx\,2^{(1+n/p-n/2)J}\). For the high sum interpolate each block:
+\[
+ \|\Delta_jv\|_2\le\|\Delta_jv\|_p^{p/2}
+                  \|\Delta_jv\|_\infty^{1-p/2}
+ \le Cx^{p/2}y^{1-p/2}2^{-m(1-p/2)j}.
+\]
+After one derivative the tail costs
+\(Cx^{p/2}y^{1-p/2}2^{[1-m(1-p/2)]J}\) by the strict inequality in
+\eqref{eq:p}. The zeroth-order term is bounded by the same geometric
+majorants, and the first ball costs \(Cx\).
+If \(x=0\) the claim is immediate. Otherwise \(x\le Cy\). For \(y/x\)
+bounded the result follows directly from \(C^{2,\alpha}\) control.
+For larger \(y/x\) choose \(2^{(m+n/p)J}\asymp y/x\), rounding \(J\)
+to an integer. The low exponent divided by \(m+n/p\) is \(\lambda\).
+Inserting the same \(J\) into the high bound gives the identical
+powers of \(x,y\). The strict geometric estimates give convergence
+in \(H^1\).
+\end{proof}
+In this range \(0<\lambda<1\). The exponent and constant depend on dimension,
+while the parameter interval is independent of it.
+
+\section{An exact curvature identity and the two-factor estimate}\label{sec:num}
+Write \(g'=\phi^*g=a+r\) and \(A_{uv}=\nabla^{g'}_u v-\nabla^a_u v\).
+For a mixed pair \(X,Y\) define \(R_{g'}(X,Y,Y,X)=
+g'(R^{g'}(X,Y)Y,X)\). We use the following covariant form of the
+coordinate numerator identity of
+\cite[Sublemma 3.7, formula (3.8)]{BDS}. It is exact whenever
+\(g'\) is positive definite.
+\begin{equation}\label{eq:exact}
+ R_{g'}(X,Y,Y,X)=H_a(r;X,Y)
+       +|A_{XY}|_{g'}^2-\langle A_{XX},A_{YY}\rangle_{g'} .
+\end{equation}
+For the derivation write \(\nabla=\nabla^a\) and put
+\[
+ C_{uv,w}=g'(A_{uv},w)=
+ \tfrac12\big((\nabla_u r)(v,w)+(\nabla_v r)(u,w)
+                               -(\nabla_w r)(u,v)\big).
+\]
+In product normal extensions at the point, lower the last index in
+the connection-difference formula \(R^{g'}=R^a+d^\nabla A+[A,A]\).
+Since \(R^a(X,Y)=0\), the resulting numerator is
+\begin{align*}
+ &(\nabla_X C)_{YY,X}-(\nabla_Y C)_{XY,X}\\
+ &\quad-(\nabla_Xg')(A_{YY},X)+(\nabla_Yg')(A_{XY},X)\\
+ &\quad+g'(A_{X,A_{YY}},X)-g'(A_{Y,A_{XY}},X).
+\end{align*}
+The first line equals \eqref{eq:linear}. In the second line substitute
+\((\nabla_u g')(v,w)=g'(A_{uv},w)+g'(v,A_{uw})\).
+The nested terms cancel the third line and the two remaining
+contractions give \eqref{eq:exact}. In particular the contractions
+are by \(g'\), including in dimensions greater than two. As a sign
+check take \(g'=a_1\oplus v^2 a_2\), with \(v>0\) depending on the
+first factor. On an \(a\)-unit mixed pair \eqref{eq:exact} gives
+\(-\Hess_1(v^2)(X,X)/2+(dv(X))^2=-v\Hess_1v(X,X)\).
+
+For \(a\)-unit mixed pairs the squared \(g'\)-area is at most 2 after
+shrinking the neighborhood, and \(|A|_a\le C|\nabla r|_a\). The
+numerator is bounded below by \(-2\kappa_{g'}\). In particular
+nonnegativity on all planes implies a nonnegative mixed numerator.
+The converse already fails for a product with a negatively curved
+factor. In the two-factor case set \(f=\|F_a r\|_{L^1(Z_a)}\).
+Using \eqref{eq:mean}, \(dV_a\asymp dV_{g'}\), and \(D(g')=D(g)\)
+gives the one-sided estimate
+\begin{equation}\label{eq:f}
+ f\le C_0D(g)+C_1\|\nabla^a r\|_{2,a}^2,\qquad
+ \|F_a r\|_\infty\le C\|r\|_{C^2},\qquad f\le Cy .
+\end{equation}
+The last two estimates follow from \eqref{eq:linear} and bounded
+volume. The use of the numerator keeps the nonlinear term quadratic
+in first derivatives.
+
+The same absorption argument applies to the finite collection of
+mixed-plane families in the next section. In the two-factor case,
+\eqref{eq:normal}, \eqref{eq:arbitrary}, and the direct bound
+\(\|F_a r\|_\infty\le C\|r\|_{C^2}\le Cy\) give
+\begin{equation}\label{eq:controlx}
+ x^p\le C\|F_a r\|_\infty^{p-1}f,
+ \qquad x\le C y^{1-1/p}f^{1/p}.
+\end{equation}
+The energy is bounded by the fixed \(H^1\) norm. The covariant
+derivative has only first derivatives of \(r\) and connection terms
+bounded using the \(C^1\) control of \(a\) in \eqref{eq:bound1}.
+Thus Lemma~\ref{lem:interp} gives
+\begin{equation}\label{eq:energy}
+ \|\nabla^a r\|_{2,a}^2\le C\|r\|_{H^1(g_0)}^2
+ \le Cx^{2(1-\lambda)}y^{2\lambda}.
+\end{equation}
+The supremum bound for \(F_a\) above still uses a uniform \(C^2\) bound
+on \(a\).
+
+Substituting \eqref{eq:controlx} into \eqref{eq:energy} gives
+\begin{equation}\label{eq:theta}
+ \|\nabla^a r\|_{2,a}^2\le C f^\theta y^{2-\theta},
+ \qquad \theta=\frac{2(1-\lambda)}{p}=\frac{2m-2+n}{mp+n}.
+\end{equation}
+The same condition that makes the high-frequency tail summable gives
+\[
+ \theta-1=\frac{m(2-p)-2}{mp+n}>0.
+\]
+For \(y>0\), the bound \(f\le Cy\) now gives
+\(f^\theta y^{2-\theta}=yf(f/y)^{\theta-1}\le Cyf\).
+When \(y=0\), the residual vanishes. Fix \(p\) and take a small common neighborhood for
+the inverses, slice, metric comparisons and interpolation, and shrink
+the input radius in \eqref{eq:bound1} so that \(C_1 C y\le1/2\).
+Equation~\eqref{eq:f} now gives \(f\le 2C_0D(g)\). In particular
+\(\|r\|_p^p\le C y^{p-1}D(g)\). Since \(q\ge p\),
+\begin{equation}\label{eq:liftq}
+ \|r\|_q^q\le \|r\|_\infty^{q-p}\|r\|_p^p
+       \le C_q y^{q-1} D(g).
+\end{equation}
+This proves the two-factor quantitative assertion, including inputs
+whose curvature changes sign.
+
+\section{Successive bipartitions in a single gauge}\label{sec:tree}
+With a nonzero curvature defect, approximating \(M_1\times M_2\times
+M_3\) by a product across \(12|3\) leaves the internal geometry of
+the first group uncontrolled. For instance let
+\[
+ g=(g_1\oplus (1+t b(z_1))g_2)\oplus g_3,\qquad
+ \int_{M_1} b\,dV_{g_1}=0,\quad b\not\equiv0 .
+\]
+For small nonzero \(t\) the identity is in the divergence slice:
+the only varying block has both indices in the second factor and
+its multiplier is independent of that factor. Its one-factor
+average vanishes. Thus the full normalized residual in this gauge is
+\(t b(z_1)g_2\ne0\), whereas every plane mixed across \(12|3\) has
+zero sectional curvature.
+
+\begin{proof}[Completion of the proof of Theorem~\ref{th:quant}]
+Keep the single normalization \eqref{eq:representative}. Fix any
+rooted binary tree with the \(k\) singleton factors as leaves.
+A node \(U\) is the set of leaves below it, with \(M_U=\prod_{i\in U}M_i\),
+\(g_{0,U}=\bigoplus_{i\in U}g_i\), \(a_U=\bigoplus_{i\in U}a_i\).
+For any such \(U\) define the tensor \(r_U\) on \(M_U\) by restricting
+\emph{both} indices of \(r\) to \(TM_U\), then averaging its coefficients
+over \(U^c\) with the fixed probabilities \(\prod_{i\notin U}\mu_i^0\).
+Empty averages act as the identity. Lift tensors at smaller nodes by
+pullback when adding them.
+
+We have \(\delta_{0,U}r_U=0\). In fact for a tangent output index
+in \(U\), average \(\delta_0 r=0\) over the omitted variables.
+The surviving derivatives commute with the average, and each
+omitted derivative contracts a divergence on a closed omitted factor,
+with the surviving indices passive, so its integral is zero.
+For an internal split \(U=V\sqcup W\) put
+\[
+ u_U=r_U-r_V-r_W .
+\]
+The two lifted tensors \(r_V,r_W\) also have zero \(g_{0,U}\)
+divergence. The average of the \(VV\) block of \(r_U\) over \(W\)
+equals \(r_V\) by iterated fixed averaging, and the \(WW\) average gives
+\(r_W\). Hence \(u_U\) is in the fixed normal complement for
+\(M_V\times M_W\). Summing all internal \(u_U\) telescopes to the
+root tensor \(r\) minus the leaf tensors \(r_{\{i\}}\). These vanish
+by the definition of \(a_i\). Thus \(r=\sum_{U\ {\rm internal}}u_U\).
+
+At a full base point let \(F_U r\) be the evaluation of
+\eqref{eq:linear} on \(a\)-unit vectors \(X\in TM_V,\ Y\in TM_W\).
+It uses only \(UU\) coefficients of \(r\) and \(U\)-derivatives.
+Indeed the connection of \(a\) is a product, with the corresponding
+Christoffel coefficients depending only on their factor. It therefore
+commutes with averaging in \(U^c\), including evaluation on factor
+unit vectors fixed during this average. The two child tensors are
+killed by the mixed operator on \(U\). Consequently
+\begin{equation}\label{eq:commute}
+ F_{a_U}u_U=\av_{U^c}^{\,0}(F_Ur).
+\end{equation}
+Every grouped background is Killing-free as observed in
+Section~\ref{sec:slice}. Apply the two-factor estimate
+\eqref{eq:arbitrary} on \(U\), then Jensen to \eqref{eq:commute}.
+On lifting the norm to \(M\), the finite volumes of omitted factors
+enter only in the constant. With \(Z_U\) denoting the full base with
+the two node sphere fibers, this gives for the fixed index \(p\)
+\begin{equation}\label{eq:tree}
+ \|r\|_p^p\le C\sum_{U\ {\rm internal}}\|F_Ur\|_{L^p(Z_U)}^p .
+\end{equation}
+Here we used the triangle inequality for the finite sum, then the
+finite-dimensional inequality for its \(p\)th power. The sphere
+probabilities belong to \(a_U\). In \(Z_U\) we use \(dV_a\) on the
+full base. This density is uniformly comparable to the fixed product
+density in Jensen's estimate. The average \(\av^0\) itself always
+uses the fixed probabilities, as required by the divergence equation.
+
+At each \emph{fixed} complementary point the integral of \(F_Ur\)
+over \(M_U\) with \(dV_{a_U}\) and its two sphere fibers vanishes
+by \eqref{eq:mean}, applied to the restricted coefficients as
+functions of \(U\). Integrate this identity over \(U^c\) with its
+\(a\)-density. For each node use the \emph{ambient} curvature
+numerator \eqref{eq:exact} of \(g'=a+r\): \(R^a(X,Y)=0\) and the
+connection-difference terms include every ambient component.
+They are bounded by \(C|\nabla^a r|^2\) regardless of the node. Set
+\[
+ f=\sum_{U\ {\rm internal}}\|F_Ur\|_{L^1(Z_U)},\qquad
+ H=\max_U\|F_Ur\|_\infty .
+\]
+The node mean identities and the ambient numerator bounds yield
+\(f\le C_0D(g)+C_1\|\nabla^a r\|_{2,a}^2\).
+The supremum bound is \(H\le C\|r\|_{C^2}\le Cy\), so the total mass of
+the finitely many \(Z_U\) gives \(f\le Cy\).
+Equation~\eqref{eq:tree} then gives \(x^p\le C H^{p-1}f\) and hence
+\(x\le C y^{1-1/p}f^{1/p}\). Applying \eqref{eq:energy} and
+\eqref{eq:theta} in the total base dimension gives
+\(\|\nabla^a r\|_{2,a}^2\le Cyf\), and the same absorption yields
+\eqref{eq:liftq}. There are finitely
+many nodes, so all the required neighborhoods can be intersected
+before the final absorption. This proves \eqref{eq:bound2}.
+\end{proof}
+
+For qualitative rigidity alone, one can instead split off one factor
+at a time. Each exact splitting at \(D(g)=0\) leaves a nonnegatively
+curved metric close to the remaining product, to which rigidity applies
+inductively. A split with a nonzero residual gives no such curvature
+control on the remaining group.
+
+In the selected gauge one can replace the all-plane minimum by the
+minimum over the union of the mixed-plane families at the internal
+nodes: only those numerators were tested, and
+\(dV_a\asymp dV_{\phi^*g}\). More precisely one may use the integral
+with \(dV_{\phi^*g}\) of the corresponding pointwise negative part
+for \(\phi^*g\). In the original metric this means the
+\(\phi_*\)-images of those families. The distinction is necessary
+even for two factors.
+
+\begin{corollary}[Uniform norm]\label{cor:uniform}
+Under Theorem~\ref{th:quant}, let \(m=2+\alpha\), \(n=\dim M\) and
+\(\eta=m/(mq+n)\). The same normalized residual satisfies
+\[
+ \|r\|_{C^0}\le C\|g-g_0\|_{C^{2,\alpha}}^{1-\eta}D(g)^\eta .
+\]
+For \(n=4\), \(\alpha=1/2\), and \(q=2\), the powers are \(13/18\)
+and \(5/18\), respectively.
+\end{corollary}
+\begin{proof}
+Use the localization and dyadic blocks from Section~\ref{sec:interp},
+now with \(u=\|r\|_q\). The low frequencies up to \(J\) cost
+\(Cu2^{(n/q)J}\) by the Bernstein bound, and the high frequencies cost
+\(Cy2^{-mJ}\) by the H\"older block bound. Balance at
+\(2^{(m+n/q)J}\asymp y/u\) and include the unit-scale block as before.
+If \(u=0\), the residual vanishes. If \(y/u\) is bounded, the direct
+bound \(\|r\|_{C^0}\le Cy\) suffices. This proves
+\[
+ \|r\|_{C^0}\le C u^{mq/(mq+n)} y^{n/(mq+n)}.
+\]
+Raising \eqref{eq:bound2} to the power \(\eta\) bounds
+\(u^{mq/(mq+n)}\) by \(C y^{(q-1)\eta}D(g)^\eta\).
+The total power of \(y\) is
+\((q-1)\eta+n/(mq+n)=1-\eta\), and \eqref{eq:bound1} controls \(y\).
+\end{proof}
+
+\section{The choice of planes and the limits of the estimates}\label{sec:limits}
+\paragraph{Sharpness of the powers.}
+For a nonnegatively curved two-factor background, take a smooth
+nonconstant function \(b\) of mean zero on the first factor and put
+\(h=b(z_1)g_2\), \(g_t=g_0+th\) for small \(t>0\).
+Since \(\delta_0 h=0\) and its product average vanishes, uniqueness
+in the local slice gives \(\phi=\Id\), \(a=g_0\), and \(r=th\).
+Smooth dependence on \(t\) on the compact plane bundle gives
+\(\sec_{g_t}\ge-Ct\) and hence \(D(g_t)\le Ct\).
+Now \(\|r\|_q^q\asymp t^q\) and \(\|r\|_{C^{2,\alpha}}\asymp t\).
+Equation~\eqref{eq:bound2} also gives \(D(g_t)\ge ct\).
+Increasing either power \(q-1\) or \(1\) in \eqref{eq:bound2} while
+holding the other fixed would bound \(t^q\) by \(o(t^q)\).
+
+\begin{proposition}\label{prop:marked}
+In Theorem~\ref{th:quant}, replacing \(D(g)\) by the defect computed
+only on the mixed planes marked by the original coordinates of \(M\)
+can make the conclusion false, even arbitrarily near a product of two
+positively curved Killing-free metrics on \(S^2\).
+\end{proposition}
+\begin{proof}
+Take two triaxial ellipsoids with their induced metrics and product
+\(a_0\). They have positive Gauss curvature and no continuous group
+of isometries (they are also the explicit Killing-free example of
+\cite[Theorem I.3.1]{BQ}). At a point \(z\), identify each tangent
+plane isometrically with \(\R^2\), and let \(J\) denote rotation by
+\(\pi/2\). For small \(t>0\) take a diffeomorphism \(\psi_t\) fixing
+\(z\) with differential
+\[
+ (u,v)\longmapsto (u+tJv,v+tu).
+\]
+In a chart centered at \(z\) add \(t\chi(u,v)(Jv,u)\) to the
+identity, with a fixed smooth cutoff \(\chi=1\) near zero and
+compact support in the chart. For small \(t\) this extends by the
+identity to a diffeomorphism converging smoothly to the identity.
+
+The pullback \(\widetilde g_t=\psi_t^*a_0\) has nonnegative sectional
+curvature everywhere. At \(z\) the numerator on the originally marked
+mixed pair \((u,0),(0,v)\), with \(|u|=|v|=1\), is
+\[
+ K_1 |u\wedge tJv|^2+K_2 |tu\wedge v|^2 ,
+\]
+where \(K_i>0\) are the two Gauss curvatures. Vanishing would require
+\(u\) parallel to both \(v\) and \(Jv\). Thus for this \(t\) the
+marked curvatures have a strictly positive minimum at \(z\) by
+compactness. Local trivialization of the marked direction bundles
+and continuity give a neighborhood on which this strict inequality
+persists, with positive margin on a smaller closed ball.
+
+In this ball take a smooth compactly supported function \(b_t\)
+equal to minus one half the squared \(\widetilde g_t\)-normal
+coordinate radius near \(z\). At \(z\) it satisfies
+\(b_t=db_t=0,\ \Hess b_t=-\widetilde g_t\).
+For \(g_{t,s}=e^{2s b_t}\widetilde g_t\) and any orthonormal pair at
+\(z\), the sectional curvature there increases by \(2s\). Indeed the
+conformal connection difference is
+\(s(db_t(X)Y+db_t(Y)X-\widetilde g_t(X,Y)\nabla b_t)\).
+At the point it vanishes, and its derivative contributes minus \(s\)
+times the trace of the Hessian on the plane. For sufficiently small
+\(s>0\) all originally marked mixed curvatures stay positive on the
+support by the margin just obtained. Off the support they remain
+nonnegative. The marked defect is zero, although every sectional
+curvature at \(z\) is strictly positive. No nontrivial Riemannian
+product has such a point. Formula~\eqref{eq:bound2} with that defect
+would force \(r=0\), a contradiction. For each \(t\downarrow0\)
+choose \(s=s(t)>0\) also small enough that the \(C^{2,\alpha}\)
+distance to \(\widetilde g_t\) is less than \(t\). This gives the
+asserted closeness to \(a_0\).
+\end{proof}
+
+\paragraph{The background hypotheses.}
+The Killing-free hypothesis cannot be removed in general. Burago and
+Qiu \cite[Part II, Theorem II.1.1]{BQ} give strictly positively
+curved metrics converging smoothly to the round product on
+\(S^2\times S^2\). There is also a direct obstruction to dropping
+connectedness. Let \(M_1\) be the disjoint union of two triaxial
+ellipsoids, with strictly positively curved metrics \(h_A,h_B\), and
+take a third such sphere \((M_2,b)\). Scale the three metrics to have
+areas \(1,2,4\), respectively. The background components are
+\(h_A\oplus b,\ h_B\oplus b\). Change only the second component to
+\(h_B\oplus(1+t)b\) for small \(t>0\). These smooth metrics converge
+to the background and have nonnegative curvature. Each connected
+component is complete and simply connected, with exactly its two
+irreducible de Rham factors: a positively curved surface has no local
+parallel line splitting. By uniqueness up to permutation
+\cite[no.~7]{deRham}, a global product on the prescribed factors would give
+an isometric surface factor common to both components. The unordered
+area sets \(\{1,4\}\) and \(\{2,4(1+t)\}\) are disjoint. This excludes
+such a product even if the diffeomorphism exchanges components.
+
+\paragraph{No positive isotropic derivative gain.}
+Even on a fixed normal slice one cannot in general replace
+\eqref{eq:arbitrary} by
+\(\|r\|_{H^\eta}\le C\|F_a r\|_2\) for any \(\eta>0\).
+Here is an example on two Killing-free spheres with \(a=g_0\). On
+the second sphere choose a Killing-free metric that is Euclidean on
+a small disk. To obtain one, start with a triaxial metric in normal
+coordinates, where \(g_{ij}=\delta_{ij}+O(|z|^2)\) and
+\(\partial g_{ij}=O(|z|)\). Use a radial cutoff on a disk of radius
+\(2\epsilon\) to replace it by \(\delta_{ij}\) on the disk of radius
+\(\epsilon\). The perturbation is \(O(\epsilon)\) in \(C^1\),
+so Killing-freeness persists by Lemma~\ref{lem:weak}. Choose a fixed
+nonzero smooth cutoff \(\chi\) compactly supported in the Euclidean
+disk. Put \(v_N=N^{-2}\chi(z)\cos(Nz_1)\) and define
+\[
+ w_N=\Hess v_N-(\tr\Hess v_N)a_2,
+\]
+extended by zero. The Euclidean commutation of derivatives gives
+\(\diver w_N=0\) exactly. Its \(22\) coordinate coefficient is
+\(\chi\cos(Nz_1)\) plus terms of the form \(O(N^{-1})\) times
+fixed cutoffs and sines or cosines. All components are bounded in
+\(L^2\). Its \(H^\eta\) norm is bounded below by \(c_\eta N^\eta\):
+the Fourier transforms of the leading coefficient are translates of
+\(\widehat\chi/2\) to \(\pm Ne_1\), with a fixed positive fraction
+of their \(L^2\) mass in balls of fixed radius about these points.
+The lower-order amplitudes give \(O(N^{\eta-1})\) in \(H^\eta\).
+Localization to a chart is legitimate here since the supports lie
+in a fixed compact subset of the disk.
+
+Take any nonzero smooth mean-zero function \(b\) on the first sphere,
+and let the only nonzero block be \(r_{22}=b(z_1)w_N(z_2)\).
+The product divergence and the one-factor averages vanish. Formula
+\eqref{eq:blocks} gives
+\(\mathcal F_a r=-\Hess_1 b\otimes w_N/2\), bounded in \(L^2\).
+The global \(H^\eta\) norm retains the lower bound: localizing in a
+first-factor chart where \(b\ne0\) gives a tensor product with a
+fixed nonzero smooth factor, and the Fourier weight on the product
+dominates that in the second variable. This example isolates the
+missing control of derivatives in the passive variable.
+
+\paragraph{Constants, exponents and the endpoint.}
+The constants depend on the factor geometry, norms, \(k,\alpha\),
+and the exponents. For example, along smooth Killing-free backgrounds
+converging smoothly to one with a nonzero Killing field \(X\), put
+\(u_j=g_j(X,\cdot)\). Then \(\|u_j\|_{W^{1,p}}\) stays bounded
+below and \(2S_{g_j}u_j=\Lie_Xg_j\to0\) in \(L^p\).
+Thus the left-inverse bound for \(S_{g_j}\) used in
+Lemma~\ref{lem:weak} cannot be uniform on such a sequence.
+For fixed \(\alpha,p\), \eqref{eq:liftq} gives a single input radius
+for all finite \(q\ge p\), with constants allowed to depend on \(q\).
+
+The \(C^2\) neighborhood question remains open here. As
+\(\alpha\downarrow0\), the interval \eqref{eq:p} collapses and the
+strict dyadic decay margin \(m(2-p)-2\) tends to zero. The construction
+gives no uniform endpoint estimate. At \(m=2\) there is no admissible
+\(p>1\). The obstruction to the interpolation estimate with
+the displayed exponents can also be seen on a fixed chart cutoff
+\(\chi(z)\cos(Nz_1)\). Its \(L^p\) norm stays bounded,
+its \(C^m\) norm is \(O(N^m)\) (use \(C^2\) at \(m=2\)), and
+its \(H^1\) norm is bounded below by \(cN\). But
+\(m\lambda-1=n[m(2-p)-2]/(2(mp+n))<0\) when \(m(2-p)<2\), contradicting
+that estimate. At equality the high-frequency sum used in
+Lemma~\ref{lem:interp} loses geometric decay, and this example gives
+no contradiction. The geometric \(C^2\) question remains open.
+
+% BEGIN BLIND OMIT
+\paragraph*{Acknowledgments.}
+The author thanks D. Burago and H. Qiu for posing the regularity
+question and for developing the linear structure used in this paper.
+
+\section{Use of AI tools}
+Xiang Qiu directed the research and takes responsibility for the claims
+and citations. OpenAI ChatGPT (GPT-6 Pro, powered by GPT-6 Astra)
+produced the initial proof for two spheres and proposed the extensions
+to general products and a quantitative estimate. ChatGPT also produced
+a consolidated draft. This manuscript incorporates its simplified
+absorption argument after a section-by-section comparison. Anthropic Claude,
+through Claude Code, rederived the estimates and checked finite
+examples in exact rational arithmetic. Separate OpenAI Codex sessions
+examined the arguments independently, supplied the marked-plane
+counterexample and the multi-factor argument, and prepared the
+manuscript. The independent AI checks are distinct from human peer
+review. No human expert has reviewed the proof line by line, and the
+proof has not been formally verified. Scripts check exponent
+identities and finite algebraic examples of the curvature formulas.
+The analytic arguments are written proofs.
+% END BLIND OMIT
+
+\clearpage
+\begin{thebibliography}{10}
+
+\bibitem{Biq} O. Biquard, \emph{Differential Geometry and Global
+Analysis}, lecture notes, Universit\'e Paris 6, 6 February 2008.
+Lemma 2.2.4 and \S2.9.
+\href{https://webusers.imj-prg.fr/~olivier.biquard/dgga2007.pdf}
+{Author's text}.
+
+\bibitem{BDS} J.-P. Bourguignon, A. Deschamps and P. Sentenac,
+Conjecture de H. Hopf sur les produits de vari\'et\'es,
+\emph{Ann. Sci. \'Ecole Norm. Sup.} (4) \textbf{5} (1972), 277--302.
+Sublemma 3.7, (3.8), (3.12), Theorem 5.3 and \S\S7.5--7.8.
+\href{https://doi.org/10.24033/asens.1229}{doi:10.24033/asens.1229}.
+
+\bibitem{BH} S. Brendle and P.-K. Hung, \emph{A metric on
+\(S^2\times S^2\) with positive sectional curvature},
+\href{https://arxiv.org/abs/2608.19068v2}{arXiv:2608.19068v2}
+(2026), Theorem 1.1.
+
+\bibitem{BQ} D. Burago and H. Qiu, \emph{Rigidity and positive curvature
+near product metrics on \(S^2\times S^2\)},
+\href{https://arxiv.org/abs/2612.00394v1}{arXiv:2612.00394v1}
+(2026), Introduction, Part I, \S\S1--3, and Part II, \S1.
+
+\bibitem{deRham} G. de Rham, Sur la r\'eductibilit\'e d'un espace de
+Riemann, \emph{Comment. Math. Helv.} \textbf{26} (1952), 328--344
+(no.~7, global decomposition and uniqueness).
+\href{https://doi.org/10.1007/BF02564308}{doi:10.1007/BF02564308}.
+
+\bibitem{Ebin} D. G. Ebin, The manifold of Riemannian metrics,
+in \emph{Global Analysis}, Proc. Sympos. Pure Math. \textbf{15},
+American Mathematical Society, 1970, 11--40, Theorem 7.4.
+\href{https://doi.org/10.1090/pspum/015/0267604}{Publisher's version}.
+
+\bibitem{Has} R. Haslhofer, Perelman's lambda-functional and the
+stability of Ricci-flat metrics, \emph{Calc. Var. Partial Differential
+Equations} \textbf{45} (2012), 481--504.
+\href{https://arxiv.org/abs/1003.4633v3}{arXiv:1003.4633v3},
+\S3, Theorem 3.1 and Remark 3.2.
+
+\bibitem{Taylor} M. E. Taylor, \emph{Short Course on Pseudodifferential
+Operators}, Lecture I, \S\S3, 4, 8, in particular (3.28),
+(3.32)--(3.33), (4.5)--(4.10).
+\href{https://mtaylor.web.unc.edu/wp-content/uploads/sites/16915/2022/05/psidolect.pdf}
+{Author's text}.
+
+\end{thebibliography}
+\end{document}
